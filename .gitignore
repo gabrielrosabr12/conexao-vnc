@@ -1,0 +1,6 @@
+conexoes_salvas/
+*.vnc
+!conexao.vnc.example
+*.jar
+*.class
+*.iml
